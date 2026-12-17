@@ -39,3 +39,5 @@ Use single-line, lowercase, scoped conventional commits following the Angular pr
 # Writing
 
 Before you draft prose for me to read or send (docs, messages, tickets, PR text), read [WRITING-STYLE.md](~/agent-rules/WRITING-STYLE.md).
+
+For PR bodies and review comments, match the tone in [PR-VOICE.md](~/agent-rules/PR-VOICE.md).

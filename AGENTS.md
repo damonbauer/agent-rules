@@ -7,11 +7,11 @@ Use the installed, authenticated CLIs:
 
 Search local repositories with shell `rg` for content and `fd` for paths, in
 place of the Grep tool. Narrow JSON with `jq`. Before you use any CLI named
-here, read its section of [TOOLING.md](~/.config/opencode/TOOLING.md).
+here, read its section of [TOOLING.md](./TOOLING.md).
 
 ## Writing style
 
-Before you draft prose for me to read or send (docs, messages, tickets, PR text), read [WRITING-STYLE.md](~/.config/opencode/WRITING-STYLE.md).
+Before you draft prose for me to read or send (docs, messages, tickets, PR text), read [WRITING-STYLE.md](./WRITING-STYLE.md).
 
 # Commits
 
@@ -38,4 +38,4 @@ Use single-line, lowercase, scoped conventional commits following the Angular pr
 
 # Writing
 
-Before you draft prose for me to read or send (docs, messages, tickets, PR text), read [WRITING-STYLE.md](~/.config/opencode/WRITING-STYLE.md).
+Before you draft prose for me to read or send (docs, messages, tickets, PR text), read [WRITING-STYLE.md](./WRITING-STYLE.md).

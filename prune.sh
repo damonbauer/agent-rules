@@ -7,9 +7,9 @@ set -euo pipefail
 apply=false
 if [[ "${1:-}" == "--apply" ]]; then apply=true; shift; fi
 
-remove=(pr animate animate-expo animation-vocabulary apple-design break-ui emil-design-eng)
+remove=(pr animate-expo animation-vocabulary apple-design break-ui emil-design-eng)
 mcps=(auth0 i18next-documentation context7 figma)
-rare=(wizard diagnosing-bugs)
+rare=(animate wizard diagnosing-bugs)
 mobile=(
   argent-android-emulator-setup argent-create-e2e argent-device-interact argent-ios-device-interact
   argent-ios-device-setup argent-ios-simulator-setup argent-lens argent-macos-app-interact

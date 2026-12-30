@@ -2,6 +2,7 @@
 
 - Library documentation: `ctx7 library <name> "<query>"` to get the library ID, then `ctx7 docs <library-id> "<query>"`, one topic per query.
 - GitHub: `gh`, narrowed with `--json <fields>` and `--jq`.
+- Local search: shell `rg` for content and `fd` for paths, in place of the Grep tool. Narrow JSON with `jq`.
 
 # Commits
 
@@ -16,7 +17,8 @@ Use single-line, lowercase, scoped conventional commits following the Angular pr
 - Choose the simplest implementation that fully meets the current requirements, with no speculative abstraction, configuration, or indirection.
 - Grow the system in layers. Start from the smallest version that works end to end, and add each capability on top of a product that already works.
 - Make architectural decisions for the long term. Simplicity rules out building for imagined requirements, not durability: when the simplest option is a stopgap you already expect to replace, choose the durable design.
-- Check a library's docs and types before you conclude it lacks a capability.
+- Remove obsolete paths outright, with no compatibility layers, fallbacks, or migrations.
+- Reach first for the project's existing dependencies, then for established, well-maintained libraries, before writing your own. Check a library's docs and types before you conclude it lacks a capability.
 
 # Collaboration
 

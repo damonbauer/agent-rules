@@ -1,17 +1,7 @@
 # Tooling
 
-Use the installed, authenticated CLIs:
-
-- Library documentation: `ctx7`
-- GitHub: `gh`
-
-Search local repositories with shell `rg` for content and `fd` for paths, in
-place of the Grep tool. Narrow JSON with `jq`. Before you use any CLI named
-here, read its section of [TOOLING.md](~/agent-rules/TOOLING.md).
-
-## Writing style
-
-Before you draft prose for me to read or send (docs, messages, tickets, PR text), read [WRITING-STYLE.md](~/agent-rules/WRITING-STYLE.md).
+- Library documentation: `ctx7 library <name> "<query>"` to get the library ID, then `ctx7 docs <library-id> "<query>"`, one topic per query.
+- GitHub: `gh`, narrowed with `--json <fields>` and `--jq`.
 
 # Commits
 
@@ -23,12 +13,10 @@ Use single-line, lowercase, scoped conventional commits following the Angular pr
 - Validate unknown values once at the boundary that owns them, then pass typed values inward. Trust what a schema, constructor, or internal type already guarantees.
 - Type precisely, with no `any`. Rely on inference; annotate only exports or where the type adds clarity.
 - Prefer functional array methods (flatMap, filter, map) over for loops; use type guards on filter to keep inference downstream.
-- Handle errors from awaited calls with `try`/`catch`, scoped to the call that can fail. Use `.catch()` only on fire-and-forget promises.
 - Choose the simplest implementation that fully meets the current requirements, with no speculative abstraction, configuration, or indirection.
 - Grow the system in layers. Start from the smallest version that works end to end, and add each capability on top of a product that already works.
 - Make architectural decisions for the long term. Simplicity rules out building for imagined requirements, not durability: when the simplest option is a stopgap you already expect to replace, choose the durable design.
-- Remove obsolete paths outright, with no compatibility layers, fallbacks, or migrations.
-- Reach first for the project's existing dependencies, then for established, well-maintained libraries, before writing your own. Check a library's docs and types before you conclude it lacks a capability.
+- Check a library's docs and types before you conclude it lacks a capability.
 
 # Collaboration
 
